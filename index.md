@@ -26,7 +26,7 @@ To join our mailing list, fill out the survey at <https://docs.google.com/forms/
 | 11/10/2026 | Robert Scholz | [Uniqueness of entire graphs evolving by mean curvature flow](https://arxiv.org/abs/2110.12026) | None | 
 | 11/17/2026 | Vince Campo | [Neural Word Embedding as Implicit Matrix Factorization](https://papers.nips.cc/paper_files/paper/2014/hash/b78666971ceae55a8e87efb7cbfd9ad4-Abstract.html) | TBA | 
 | 11/24/2026 | Break | None | None | 
-| 12/1/2026 | Jack Ramina | TBA | TBA | 
+| 12/1/2026 | Jack Ramina | [Optimal Sampling Methods for Function Approximation On General 2D Domains](https://search.lib.asu.edu/permalink/01ASU_INST/1da5cgk/cdi_proquest_journals_3199074916) | TBA | 
 
 For a list of past presentations, click [here](archive.md).
 
