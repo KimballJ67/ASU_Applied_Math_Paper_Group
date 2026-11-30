@@ -24,7 +24,7 @@ To join our mailing list, fill out the survey at <https://docs.google.com/forms/
 | 10/27/2026 | Jordan Dworaczyk | [A GCV based method for nonlinear ill-posed problems](https://link.springer.com/article/10.1023/A:1011599530422) | None |
 | 11/3/2026 | Break | None | None | 
 | 11/10/2026 | Robert Scholz | [Uniqueness of entire graphs evolving by mean curvature flow](https://arxiv.org/abs/2110.12026) | None | 
-| 11/17/2026 | Vince Campo | [Neural Word Embedding as Implicit Matrix Factorization](https://papers.nips.cc/paper_files/paper/2014/hash/b78666971ceae55a8e87efb7cbfd9ad4-Abstract.html) | TBA | 
+| 11/17/2026 | Vince Campo | [Neural Word Embedding as Implicit Matrix Factorization](https://papers.nips.cc/paper_files/paper/2014/hash/b78666971ceae55a8e87efb7cbfd9ad4-Abstract.html) | [slides](11_17_2026/Neural_Word_Embedding.pdf) | 
 | 11/24/2026 | Break | None | None | 
 | 12/1/2026 | Jack Ramina | [Optimal Sampling Methods for Function Approximation On General 2D Domains](https://search.lib.asu.edu/permalink/01ASU_INST/1da5cgk/cdi_proquest_journals_3199074916) | TBA | 
 
